@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T21:18:18Z",
+  "updated_at": "2026-12-04T10:54:08Z",
   "confirmed_oversold": [
     {
       "ticker": "SSTK",
@@ -52,7 +52,7 @@
     {
       "ticker": "ABR",
       "confirmed_rsi": 19.51,
-      "current_rsi": 18.08,
+      "current_rsi": 18.1,
       "price": 0.96
     },
     {
@@ -106,8 +106,8 @@
     {
       "ticker": "HUBG",
       "confirmed_rsi": 21.8,
-      "current_rsi": 21.58,
-      "price": 22.93
+      "current_rsi": 21.59,
+      "price": 22.94
     },
     {
       "ticker": "AMSF",
@@ -586,7 +586,7 @@
     {
       "ticker": "GT",
       "confirmed_rsi": 29.43,
-      "current_rsi": 27.62,
+      "current_rsi": 27.65,
       "price": 3.31
     },
     {
