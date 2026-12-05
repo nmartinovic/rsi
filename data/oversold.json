@@ -1,709 +1,547 @@
 {
-  "updated_at": "2026-12-04T10:54:08Z",
+  "updated_at": "2026-12-05T03:17:53Z",
   "confirmed_oversold": [
     {
-      "ticker": "SSTK",
-      "confirmed_rsi": 14.61,
-      "current_rsi": 14.53,
-      "price": 2.11
-    },
-    {
-      "ticker": "APTV",
-      "confirmed_rsi": 14.64,
-      "current_rsi": 16.44,
-      "price": 38.06
-    },
-    {
-      "ticker": "SNEX",
-      "confirmed_rsi": 17.09,
-      "current_rsi": 21.32,
-      "price": 39.05
-    },
-    {
       "ticker": "UNIT",
-      "confirmed_rsi": 17.6,
-      "current_rsi": 18.87,
-      "price": 4.11
+      "confirmed_rsi": 12.75,
+      "current_rsi": 12.54,
+      "price": 3.91
     },
     {
-      "ticker": "CCOI",
-      "confirmed_rsi": 18.28,
-      "current_rsi": 19.0,
-      "price": 3.05
-    },
-    {
-      "ticker": "CRS",
-      "confirmed_rsi": 18.61,
-      "current_rsi": 33.47,
-      "price": 321.89
-    },
-    {
-      "ticker": "SPXC",
-      "confirmed_rsi": 18.82,
-      "current_rsi": 27.24,
-      "price": 152.47
-    },
-    {
-      "ticker": "ALB",
-      "confirmed_rsi": 18.96,
-      "current_rsi": 23.08,
-      "price": 85.76
-    },
-    {
-      "ticker": "ABR",
-      "confirmed_rsi": 19.51,
-      "current_rsi": 18.1,
-      "price": 0.96
-    },
-    {
-      "ticker": "DY",
-      "confirmed_rsi": 20.07,
-      "current_rsi": 24.72,
-      "price": 195.06
-    },
-    {
-      "ticker": "CC",
-      "confirmed_rsi": 20.13,
-      "current_rsi": 27.35,
-      "price": 12.37
-    },
-    {
-      "ticker": "MPT",
-      "confirmed_rsi": 20.33,
-      "current_rsi": 27.5,
-      "price": 2.1
-    },
-    {
-      "ticker": "AA",
-      "confirmed_rsi": 20.94,
-      "current_rsi": 25.31,
-      "price": 36.92
-    },
-    {
-      "ticker": "NXRT",
-      "confirmed_rsi": 21.27,
-      "current_rsi": 20.37,
-      "price": 15.02
-    },
-    {
-      "ticker": "HE",
-      "confirmed_rsi": 21.4,
-      "current_rsi": 20.7,
-      "price": 8.01
-    },
-    {
-      "ticker": "STRL",
-      "confirmed_rsi": 21.46,
-      "current_rsi": 29.05,
-      "price": 325.08
-    },
-    {
-      "ticker": "CMI",
-      "confirmed_rsi": 21.8,
-      "current_rsi": 31.4,
-      "price": 456.51
-    },
-    {
-      "ticker": "HUBG",
-      "confirmed_rsi": 21.8,
-      "current_rsi": 21.59,
-      "price": 22.94
-    },
-    {
-      "ticker": "AMSF",
-      "confirmed_rsi": 22.16,
-      "current_rsi": 21.7,
-      "price": 17.96
+      "ticker": "SSTK",
+      "confirmed_rsi": 13.42,
+      "current_rsi": 13.26,
+      "price": 2.18
     },
     {
       "ticker": "MRTN",
-      "confirmed_rsi": 22.21,
-      "current_rsi": 30.31,
-      "price": 12.38
+      "confirmed_rsi": 14.21,
+      "current_rsi": 22.42,
+      "price": 12.22
     },
     {
-      "ticker": "CW",
-      "confirmed_rsi": 22.27,
-      "current_rsi": 30.37,
-      "price": 481.85
+      "ticker": "HE",
+      "confirmed_rsi": 14.28,
+      "current_rsi": 13.62,
+      "price": 7.86
     },
     {
-      "ticker": "AESI",
-      "confirmed_rsi": 22.52,
-      "current_rsi": 29.1,
-      "price": 6.25
+      "ticker": "APTV",
+      "confirmed_rsi": 15.43,
+      "current_rsi": 15.35,
+      "price": 37.98
     },
     {
-      "ticker": "UVV",
-      "confirmed_rsi": 22.69,
-      "current_rsi": 33.61,
-      "price": 36.26
+      "ticker": "CCOI",
+      "confirmed_rsi": 16.19,
+      "current_rsi": 15.78,
+      "price": 2.65
     },
     {
-      "ticker": "ENS",
-      "confirmed_rsi": 22.97,
-      "current_rsi": 30.52,
-      "price": 140.3
+      "ticker": "MPT",
+      "confirmed_rsi": 17.75,
+      "current_rsi": 20.56,
+      "price": 1.94
     },
     {
-      "ticker": "KMT",
-      "confirmed_rsi": 23.09,
-      "current_rsi": 26.13,
-      "price": 23.19
+      "ticker": "ABR",
+      "confirmed_rsi": 17.82,
+      "current_rsi": 16.43,
+      "price": 0.92
     },
     {
-      "ticker": "SNDR",
-      "confirmed_rsi": 23.27,
-      "current_rsi": 30.56,
-      "price": 29.78
+      "ticker": "SNEX",
+      "confirmed_rsi": 18.76,
+      "current_rsi": 18.44,
+      "price": 37.12
     },
     {
-      "ticker": "LUMN",
-      "confirmed_rsi": 23.67,
-      "current_rsi": 30.38,
-      "price": 4.18
+      "ticker": "ALB",
+      "confirmed_rsi": 20.06,
+      "current_rsi": 21.9,
+      "price": 84.76
     },
     {
-      "ticker": "SEDG",
-      "confirmed_rsi": 23.67,
-      "current_rsi": 26.27,
-      "price": 21.3
-    },
-    {
-      "ticker": "GNTX",
-      "confirmed_rsi": 23.7,
-      "current_rsi": 30.9,
-      "price": 20.3
-    },
-    {
-      "ticker": "CABO",
-      "confirmed_rsi": 23.73,
-      "current_rsi": 23.74,
-      "price": 1.81
-    },
-    {
-      "ticker": "BXMT",
-      "confirmed_rsi": 23.94,
-      "current_rsi": 23.86,
-      "price": 10.77
-    },
-    {
-      "ticker": "BWXT",
-      "confirmed_rsi": 24.05,
-      "current_rsi": 37.27,
-      "price": 131.97
-    },
-    {
-      "ticker": "WINA",
-      "confirmed_rsi": 24.18,
-      "current_rsi": 22.75,
-      "price": 254.56
-    },
-    {
-      "ticker": "BWA",
-      "confirmed_rsi": 24.28,
-      "current_rsi": 29.98,
-      "price": 52.38
-    },
-    {
-      "ticker": "BHF",
-      "confirmed_rsi": 24.3,
-      "current_rsi": 33.38,
-      "price": 44.84
-    },
-    {
-      "ticker": "MTX",
-      "confirmed_rsi": 24.5,
-      "current_rsi": 24.29,
-      "price": 59.64
-    },
-    {
-      "ticker": "SAFE",
-      "confirmed_rsi": 24.55,
-      "current_rsi": 23.14,
-      "price": 9.35
-    },
-    {
-      "ticker": "CAT",
-      "confirmed_rsi": 24.62,
-      "current_rsi": 32.15,
-      "price": 596.11
-    },
-    {
-      "ticker": "TKR",
-      "confirmed_rsi": 24.65,
-      "current_rsi": 37.27,
-      "price": 110.26
-    },
-    {
-      "ticker": "HTLD",
-      "confirmed_rsi": 24.87,
-      "current_rsi": 29.86,
-      "price": 10.49
-    },
-    {
-      "ticker": "ORA",
-      "confirmed_rsi": 24.98,
-      "current_rsi": 34.94,
-      "price": 93.33
-    },
-    {
-      "ticker": "WAFD",
-      "confirmed_rsi": 24.99,
-      "current_rsi": 21.7,
-      "price": 25.49
-    },
-    {
-      "ticker": "HTZ",
-      "confirmed_rsi": 25.19,
-      "current_rsi": 25.08,
-      "price": 1.03
-    },
-    {
-      "ticker": "ANDE",
-      "confirmed_rsi": 25.44,
-      "current_rsi": 29.3,
-      "price": 45.04
-    },
-    {
-      "ticker": "STWD",
-      "confirmed_rsi": 25.49,
-      "current_rsi": 23.87,
-      "price": 11.1
-    },
-    {
-      "ticker": "ADEA",
-      "confirmed_rsi": 25.59,
-      "current_rsi": 31.35,
-      "price": 15.99
-    },
-    {
-      "ticker": "RMBS",
-      "confirmed_rsi": 25.67,
-      "current_rsi": 35.69,
-      "price": 84.07
-    },
-    {
-      "ticker": "VRRM",
-      "confirmed_rsi": 25.79,
-      "current_rsi": 23.37,
-      "price": 1.39
-    },
-    {
-      "ticker": "ADNT",
-      "confirmed_rsi": 25.9,
-      "current_rsi": 25.31,
-      "price": 14.96
-    },
-    {
-      "ticker": "MTZ",
-      "confirmed_rsi": 25.95,
-      "current_rsi": 36.12,
-      "price": 192.57
-    },
-    {
-      "ticker": "LEA",
-      "confirmed_rsi": 26.02,
-      "current_rsi": 25.75,
-      "price": 103.53
-    },
-    {
-      "ticker": "FLEX",
-      "confirmed_rsi": 26.09,
-      "current_rsi": 34.14,
-      "price": 80.14
-    },
-    {
-      "ticker": "JBL",
-      "confirmed_rsi": 26.31,
-      "current_rsi": 35.64,
-      "price": 257.75
-    },
-    {
-      "ticker": "FSLR",
-      "confirmed_rsi": 26.33,
-      "current_rsi": 28.9,
-      "price": 153.22
-    },
-    {
-      "ticker": "TTMI",
-      "confirmed_rsi": 26.34,
-      "current_rsi": 32.35,
-      "price": 73.48
-    },
-    {
-      "ticker": "ENPH",
-      "confirmed_rsi": 26.51,
-      "current_rsi": 29.73,
-      "price": 22.8
-    },
-    {
-      "ticker": "LBRT",
-      "confirmed_rsi": 26.8,
-      "current_rsi": 34.48,
-      "price": 14.39
-    },
-    {
-      "ticker": "PLXS",
-      "confirmed_rsi": 26.89,
-      "current_rsi": 35.8,
-      "price": 209.75
-    },
-    {
-      "ticker": "HWC",
-      "confirmed_rsi": 26.92,
-      "current_rsi": 24.42,
-      "price": 58.0
-    },
-    {
-      "ticker": "ST",
-      "confirmed_rsi": 26.99,
-      "current_rsi": 37.87,
-      "price": 40.13
-    },
-    {
-      "ticker": "KALU",
-      "confirmed_rsi": 27.03,
-      "current_rsi": 31.65,
-      "price": 103.48
-    },
-    {
-      "ticker": "FLG",
-      "confirmed_rsi": 27.04,
-      "current_rsi": 23.99,
-      "price": 10.0
-    },
-    {
-      "ticker": "RWT",
-      "confirmed_rsi": 27.16,
-      "current_rsi": 23.63,
-      "price": 2.53
-    },
-    {
-      "ticker": "ESE",
-      "confirmed_rsi": 27.17,
-      "current_rsi": 35.84,
-      "price": 231.75
-    },
-    {
-      "ticker": "CENX",
-      "confirmed_rsi": 27.2,
-      "current_rsi": 30.97,
-      "price": 31.62
-    },
-    {
-      "ticker": "IPGP",
-      "confirmed_rsi": 27.39,
-      "current_rsi": 38.08,
-      "price": 72.59
-    },
-    {
-      "ticker": "BFS",
-      "confirmed_rsi": 27.41,
-      "current_rsi": 24.93,
-      "price": 27.61
-    },
-    {
-      "ticker": "VMI",
-      "confirmed_rsi": 27.65,
-      "current_rsi": 37.77,
-      "price": 442.35
-    },
-    {
-      "ticker": "BTU",
-      "confirmed_rsi": 27.73,
-      "current_rsi": 30.5,
-      "price": 17.09
-    },
-    {
-      "ticker": "VSH",
-      "confirmed_rsi": 27.75,
-      "current_rsi": 32.64,
-      "price": 26.07
-    },
-    {
-      "ticker": "PLAY",
-      "confirmed_rsi": 27.85,
-      "current_rsi": 29.17,
-      "price": 6.08
-    },
-    {
-      "ticker": "MNRO",
-      "confirmed_rsi": 27.87,
-      "current_rsi": 26.89,
-      "price": 7.5
-    },
-    {
-      "ticker": "POWL",
-      "confirmed_rsi": 27.87,
-      "current_rsi": 38.54,
-      "price": 183.13
-    },
-    {
-      "ticker": "BROS",
-      "confirmed_rsi": 27.91,
-      "current_rsi": 28.6,
-      "price": 36.43
-    },
-    {
-      "ticker": "C",
-      "confirmed_rsi": 28.05,
-      "current_rsi": 35.32,
-      "price": 117.62
-    },
-    {
-      "ticker": "DOCN",
-      "confirmed_rsi": 28.05,
-      "current_rsi": 33.55,
-      "price": 83.34
+      "ticker": "CC",
+      "confirmed_rsi": 20.21,
+      "current_rsi": 23.62,
+      "price": 12.22
     },
     {
       "ticker": "SAIA",
-      "confirmed_rsi": 28.06,
-      "current_rsi": 38.49,
-      "price": 356.71
+      "confirmed_rsi": 20.42,
+      "current_rsi": 25.56,
+      "price": 336.44
     },
     {
-      "ticker": "TFIN",
-      "confirmed_rsi": 28.18,
-      "current_rsi": 27.23,
-      "price": 54.6
+      "ticker": "LUMN",
+      "confirmed_rsi": 20.66,
+      "current_rsi": 22.03,
+      "price": 3.87
     },
     {
-      "ticker": "KTOS",
-      "confirmed_rsi": 28.23,
-      "current_rsi": 33.38,
-      "price": 32.15
-    },
-    {
-      "ticker": "MYRG",
-      "confirmed_rsi": 28.36,
-      "current_rsi": 40.51,
-      "price": 307.27
-    },
-    {
-      "ticker": "STRA",
-      "confirmed_rsi": 28.39,
-      "current_rsi": 28.22,
-      "price": 52.48
-    },
-    {
-      "ticker": "CLSK",
-      "confirmed_rsi": 28.47,
-      "current_rsi": 30.29,
-      "price": 5.61
-    },
-    {
-      "ticker": "FMC",
-      "confirmed_rsi": 28.66,
-      "current_rsi": 28.55,
-      "price": 4.06
+      "ticker": "HUBG",
+      "confirmed_rsi": 21.1,
+      "current_rsi": 19.91,
+      "price": 21.55
     },
     {
       "ticker": "IBOC",
-      "confirmed_rsi": 28.87,
-      "current_rsi": 26.08,
-      "price": 61.89
+      "confirmed_rsi": 21.66,
+      "current_rsi": 19.77,
+      "price": 62.66
     },
     {
-      "ticker": "WERN",
-      "confirmed_rsi": 28.87,
-      "current_rsi": 31.31,
-      "price": 27.52
+      "ticker": "SEDG",
+      "confirmed_rsi": 22.03,
+      "current_rsi": 22.35,
+      "price": 21.16
     },
     {
-      "ticker": "NGVT",
-      "confirmed_rsi": 29.03,
-      "current_rsi": 33.69,
-      "price": 59.86
+      "ticker": "SAFE",
+      "confirmed_rsi": 22.15,
+      "current_rsi": 20.31,
+      "price": 9.29
     },
     {
-      "ticker": "GOOG",
-      "confirmed_rsi": 29.14,
-      "current_rsi": 36.38,
-      "price": 287.74
+      "ticker": "UVV",
+      "confirmed_rsi": 22.19,
+      "current_rsi": 32.2,
+      "price": 36.26
     },
     {
-      "ticker": "RRR",
-      "confirmed_rsi": 29.16,
-      "current_rsi": 26.89,
-      "price": 45.56
+      "ticker": "STWD",
+      "confirmed_rsi": 22.59,
+      "current_rsi": 20.5,
+      "price": 11.1
     },
     {
-      "ticker": "ICHR",
-      "confirmed_rsi": 29.21,
-      "current_rsi": 31.76,
-      "price": 29.04
+      "ticker": "HTLD",
+      "confirmed_rsi": 22.74,
+      "current_rsi": 26.05,
+      "price": 10.37
     },
     {
-      "ticker": "REX",
-      "confirmed_rsi": 29.24,
-      "current_rsi": 35.99,
-      "price": 35.74
+      "ticker": "ENPH",
+      "confirmed_rsi": 22.87,
+      "current_rsi": 23.31,
+      "price": 21.88
     },
     {
-      "ticker": "AMKR",
-      "confirmed_rsi": 29.3,
-      "current_rsi": 33.31,
-      "price": 36.24
+      "ticker": "CRS",
+      "confirmed_rsi": 23.02,
+      "current_rsi": 31.97,
+      "price": 305.38
     },
     {
-      "ticker": "ON",
-      "confirmed_rsi": 29.3,
-      "current_rsi": 36.91,
-      "price": 71.55
+      "ticker": "WAFD",
+      "confirmed_rsi": 23.12,
+      "current_rsi": 19.75,
+      "price": 25.46
     },
     {
-      "ticker": "OI",
-      "confirmed_rsi": 29.32,
-      "current_rsi": 29.17,
-      "price": 4.81
+      "ticker": "NXRT",
+      "confirmed_rsi": 23.14,
+      "current_rsi": 21.44,
+      "price": 14.68
     },
     {
-      "ticker": "GNL",
-      "confirmed_rsi": 29.33,
-      "current_rsi": 27.71,
-      "price": 6.34
+      "ticker": "CABO",
+      "confirmed_rsi": 23.37,
+      "current_rsi": 23.51,
+      "price": 2.15
     },
     {
-      "ticker": "INVA",
-      "confirmed_rsi": 29.37,
-      "current_rsi": 31.28,
-      "price": 19.02
+      "ticker": "BXMT",
+      "confirmed_rsi": 23.38,
+      "current_rsi": 25.83,
+      "price": 10.95
     },
     {
-      "ticker": "KLIC",
-      "confirmed_rsi": 29.38,
-      "current_rsi": 34.66,
-      "price": 64.81
+      "ticker": "STRL",
+      "confirmed_rsi": 23.52,
+      "current_rsi": 26.95,
+      "price": 301.53
     },
     {
-      "ticker": "BHE",
-      "confirmed_rsi": 29.4,
-      "current_rsi": 35.54,
-      "price": 61.87
+      "ticker": "CMI",
+      "confirmed_rsi": 23.58,
+      "current_rsi": 27.12,
+      "price": 444.05
+    },
+    {
+      "ticker": "VSH",
+      "confirmed_rsi": 24.57,
+      "current_rsi": 26.02,
+      "price": 24.68
+    },
+    {
+      "ticker": "HTZ",
+      "confirmed_rsi": 24.64,
+      "current_rsi": 24.08,
+      "price": 1.03
+    },
+    {
+      "ticker": "ENS",
+      "confirmed_rsi": 24.69,
+      "current_rsi": 27.61,
+      "price": 137.19
+    },
+    {
+      "ticker": "PLAY",
+      "confirmed_rsi": 24.69,
+      "current_rsi": 23.63,
+      "price": 6.0
     },
     {
       "ticker": "GT",
-      "confirmed_rsi": 29.43,
-      "current_rsi": 27.65,
-      "price": 3.31
+      "confirmed_rsi": 24.8,
+      "current_rsi": 25.19,
+      "price": 3.49
     },
     {
-      "ticker": "KLAC",
-      "confirmed_rsi": 29.47,
-      "current_rsi": 36.72,
-      "price": 154.29
+      "ticker": "DY",
+      "confirmed_rsi": 24.84,
+      "current_rsi": 26.58,
+      "price": 188.18
     },
     {
-      "ticker": "RBC",
-      "confirmed_rsi": 29.57,
-      "current_rsi": 44.99,
-      "price": 522.85
+      "ticker": "MTZ",
+      "confirmed_rsi": 25.12,
+      "current_rsi": 32.04,
+      "price": 181.06
     },
     {
-      "ticker": "CLB",
-      "confirmed_rsi": 29.67,
-      "current_rsi": 32.19,
-      "price": 8.53
+      "ticker": "BHF",
+      "confirmed_rsi": 25.2,
+      "current_rsi": 31.63,
+      "price": 43.78
     },
     {
-      "ticker": "LOPE",
-      "confirmed_rsi": 29.69,
-      "current_rsi": 28.66,
-      "price": 112.01
+      "ticker": "AMSF",
+      "confirmed_rsi": 25.53,
+      "current_rsi": 25.4,
+      "price": 17.74
+    },
+    {
+      "ticker": "AESI",
+      "confirmed_rsi": 25.59,
+      "current_rsi": 31.86,
+      "price": 6.24
+    },
+    {
+      "ticker": "MNRO",
+      "confirmed_rsi": 25.63,
+      "current_rsi": 24.0,
+      "price": 7.13
+    },
+    {
+      "ticker": "ORA",
+      "confirmed_rsi": 25.98,
+      "current_rsi": 34.31,
+      "price": 92.32
+    },
+    {
+      "ticker": "WERN",
+      "confirmed_rsi": 26.11,
+      "current_rsi": 26.65,
+      "price": 26.91
+    },
+    {
+      "ticker": "FHB",
+      "confirmed_rsi": 26.21,
+      "current_rsi": 23.17,
+      "price": 22.59
+    },
+    {
+      "ticker": "VRRM",
+      "confirmed_rsi": 26.43,
+      "current_rsi": 24.33,
+      "price": 1.36
+    },
+    {
+      "ticker": "ANDE",
+      "confirmed_rsi": 26.55,
+      "current_rsi": 27.96,
+      "price": 44.2
+    },
+    {
+      "ticker": "FLG",
+      "confirmed_rsi": 26.61,
+      "current_rsi": 23.34,
+      "price": 10.11
+    },
+    {
+      "ticker": "KMT",
+      "confirmed_rsi": 26.64,
+      "current_rsi": 26.29,
+      "price": 22.76
+    },
+    {
+      "ticker": "RWT",
+      "confirmed_rsi": 26.66,
+      "current_rsi": 24.86,
+      "price": 2.65
+    },
+    {
+      "ticker": "CW",
+      "confirmed_rsi": 27.01,
+      "current_rsi": 30.55,
+      "price": 471.38
+    },
+    {
+      "ticker": "AA",
+      "confirmed_rsi": 27.13,
+      "current_rsi": 29.12,
+      "price": 37.18
+    },
+    {
+      "ticker": "FSLR",
+      "confirmed_rsi": 27.21,
+      "current_rsi": 27.19,
+      "price": 149.66
+    },
+    {
+      "ticker": "MTX",
+      "confirmed_rsi": 27.23,
+      "current_rsi": 25.3,
+      "price": 59.14
     },
     {
       "ticker": "SHEN",
-      "confirmed_rsi": 29.74,
-      "current_rsi": 32.25,
-      "price": 9.55
+      "confirmed_rsi": 27.44,
+      "current_rsi": 28.78,
+      "price": 9.41
     },
     {
-      "ticker": "KOP",
-      "confirmed_rsi": 29.78,
-      "current_rsi": 32.73,
-      "price": 31.85
+      "ticker": "ON",
+      "confirmed_rsi": 27.7,
+      "current_rsi": 27.85,
+      "price": 66.39
     },
     {
-      "ticker": "NVDA",
-      "confirmed_rsi": 29.9,
-      "current_rsi": 30.72,
-      "price": 150.57
+      "ticker": "AMKR",
+      "confirmed_rsi": 28.09,
+      "current_rsi": 27.64,
+      "price": 33.31
+    },
+    {
+      "ticker": "JEF",
+      "confirmed_rsi": 28.1,
+      "current_rsi": 33.17,
+      "price": 42.74
+    },
+    {
+      "ticker": "GNL",
+      "confirmed_rsi": 28.13,
+      "current_rsi": 26.45,
+      "price": 6.32
+    },
+    {
+      "ticker": "BROS",
+      "confirmed_rsi": 28.16,
+      "current_rsi": 27.43,
+      "price": 35.36
+    },
+    {
+      "ticker": "CLSK",
+      "confirmed_rsi": 28.3,
+      "current_rsi": 28.0,
+      "price": 4.97
+    },
+    {
+      "ticker": "MCHP",
+      "confirmed_rsi": 28.33,
+      "current_rsi": 31.14,
+      "price": 62.5
+    },
+    {
+      "ticker": "GNTX",
+      "confirmed_rsi": 28.38,
+      "current_rsi": 34.03,
+      "price": 20.49
+    },
+    {
+      "ticker": "TFIN",
+      "confirmed_rsi": 28.44,
+      "current_rsi": 26.41,
+      "price": 53.99
+    },
+    {
+      "ticker": "TTMI",
+      "confirmed_rsi": 28.52,
+      "current_rsi": 29.38,
+      "price": 65.43
+    },
+    {
+      "ticker": "ESE",
+      "confirmed_rsi": 28.65,
+      "current_rsi": 31.51,
+      "price": 221.23
+    },
+    {
+      "ticker": "HWC",
+      "confirmed_rsi": 28.66,
+      "current_rsi": 25.15,
+      "price": 57.23
+    },
+    {
+      "ticker": "LEA",
+      "confirmed_rsi": 28.67,
+      "current_rsi": 28.03,
+      "price": 103.37
     },
     {
       "ticker": "LSTR",
-      "confirmed_rsi": 29.98,
-      "current_rsi": 36.44,
-      "price": 161.51
+      "confirmed_rsi": 28.73,
+      "current_rsi": 33.43,
+      "price": 159.19
+    },
+    {
+      "ticker": "WINA",
+      "confirmed_rsi": 28.83,
+      "current_rsi": 26.99,
+      "price": 250.59
+    },
+    {
+      "ticker": "MARA",
+      "confirmed_rsi": 29.01,
+      "current_rsi": 27.91,
+      "price": 5.08
+    },
+    {
+      "ticker": "ADAM",
+      "confirmed_rsi": 29.24,
+      "current_rsi": 27.14,
+      "price": 4.87
+    },
+    {
+      "ticker": "ODFL",
+      "confirmed_rsi": 29.29,
+      "current_rsi": 34.91,
+      "price": 181.92
+    },
+    {
+      "ticker": "HXL",
+      "confirmed_rsi": 29.44,
+      "current_rsi": 35.44,
+      "price": 78.3
+    },
+    {
+      "ticker": "FFIN",
+      "confirmed_rsi": 29.48,
+      "current_rsi": 25.11,
+      "price": 28.1
+    },
+    {
+      "ticker": "ADNT",
+      "confirmed_rsi": 29.63,
+      "current_rsi": 29.49,
+      "price": 15.26
+    },
+    {
+      "ticker": "BWA",
+      "confirmed_rsi": 29.78,
+      "current_rsi": 31.88,
+      "price": 51.22
+    },
+    {
+      "ticker": "LII",
+      "confirmed_rsi": 29.87,
+      "current_rsi": 35.47,
+      "price": 368.14
+    },
+    {
+      "ticker": "BA",
+      "confirmed_rsi": 29.93,
+      "current_rsi": 31.7,
+      "price": 169.49
+    },
+    {
+      "ticker": "LBRT",
+      "confirmed_rsi": 29.99,
+      "current_rsi": 35.56,
+      "price": 14.07
     }
   ],
   "current_only_oversold": [
     {
       "ticker": "NBHC",
-      "confirmed_rsi": 31.81,
-      "current_rsi": 24.5,
-      "price": 33.22
+      "confirmed_rsi": 35.85,
+      "current_rsi": 25.44,
+      "price": 32.38
     },
     {
-      "ticker": "FHB",
-      "confirmed_rsi": 31.21,
-      "current_rsi": 27.64,
-      "price": 22.33
-    },
-    {
-      "ticker": "MCY",
-      "confirmed_rsi": 30.84,
-      "current_rsi": 27.77,
-      "price": 78.36
-    },
-    {
-      "ticker": "UNF",
-      "confirmed_rsi": 37.51,
-      "current_rsi": 28.0,
-      "price": 200.9
-    },
-    {
-      "ticker": "ADAM",
-      "confirmed_rsi": 30.56,
-      "current_rsi": 28.19,
-      "price": 4.84
-    },
-    {
-      "ticker": "FBRT",
-      "confirmed_rsi": 32.52,
-      "current_rsi": 28.68,
-      "price": 5.87
-    },
-    {
-      "ticker": "PZZA",
-      "confirmed_rsi": 32.15,
-      "current_rsi": 28.94,
-      "price": 18.98
-    },
-    {
-      "ticker": "BANC",
-      "confirmed_rsi": 33.98,
-      "current_rsi": 29.45,
-      "price": 15.82
-    },
-    {
-      "ticker": "DAN",
-      "confirmed_rsi": 32.81,
-      "current_rsi": 29.57,
-      "price": 21.26
+      "ticker": "BFS",
+      "confirmed_rsi": 30.51,
+      "current_rsi": 27.28,
+      "price": 27.68
     },
     {
       "ticker": "BOH",
-      "confirmed_rsi": 33.83,
-      "current_rsi": 29.81,
-      "price": 63.81
+      "confirmed_rsi": 33.32,
+      "current_rsi": 27.92,
+      "price": 63.47
     },
     {
-      "ticker": "SFM",
-      "confirmed_rsi": 31.39,
-      "current_rsi": 29.86,
-      "price": 50.79
+      "ticker": "NVDA",
+      "confirmed_rsi": 30.79,
+      "current_rsi": 28.33,
+      "price": 138.81
+    },
+    {
+      "ticker": "MMI",
+      "confirmed_rsi": 32.47,
+      "current_rsi": 28.41,
+      "price": 22.29
+    },
+    {
+      "ticker": "COIN",
+      "confirmed_rsi": 31.83,
+      "current_rsi": 28.68,
+      "price": 91.32
+    },
+    {
+      "ticker": "UNF",
+      "confirmed_rsi": 37.52,
+      "current_rsi": 28.81,
+      "price": 202.5
+    },
+    {
+      "ticker": "ORCL",
+      "confirmed_rsi": 31.45,
+      "current_rsi": 29.34,
+      "price": 97.52
+    },
+    {
+      "ticker": "WAL",
+      "confirmed_rsi": 36.42,
+      "current_rsi": 29.37,
+      "price": 66.1
+    },
+    {
+      "ticker": "AAT",
+      "confirmed_rsi": 37.07,
+      "current_rsi": 29.43,
+      "price": 20.08
+    },
+    {
+      "ticker": "FBRT",
+      "confirmed_rsi": 34.08,
+      "current_rsi": 29.47,
+      "price": 5.82
+    },
+    {
+      "ticker": "MCRI",
+      "confirmed_rsi": 30.32,
+      "current_rsi": 29.48,
+      "price": 106.27
+    },
+    {
+      "ticker": "PZZA",
+      "confirmed_rsi": 33.69,
+      "current_rsi": 29.79,
+      "price": 18.84
     }
   ]
 }
