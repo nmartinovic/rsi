@@ -5,11 +5,6 @@
       "confirmed_rsi_at_alert": 20.67,
       "furthest_leap": "2028-01-21"
     },
-    "PZZA": {
-      "first_alert_date": "2026-09-06",
-      "confirmed_rsi_at_alert": 26.94,
-      "furthest_leap": "2028-12-15"
-    },
     "ABR": {
       "first_alert_date": "2026-09-27",
       "confirmed_rsi_at_alert": 24.52,
@@ -70,11 +65,6 @@
       "confirmed_rsi_at_alert": 29.38,
       "furthest_leap": "2028-12-15"
     },
-    "ARR": {
-      "first_alert_date": "2026-11-01",
-      "confirmed_rsi_at_alert": 23.49,
-      "furthest_leap": "2029-01-19"
-    },
     "DY": {
       "first_alert_date": "2026-11-01",
       "confirmed_rsi_at_alert": 26.5,
@@ -98,11 +88,6 @@
     "ENPH": {
       "first_alert_date": "2026-11-08",
       "confirmed_rsi_at_alert": 28.33,
-      "furthest_leap": "2029-01-19"
-    },
-    "CAT": {
-      "first_alert_date": "2026-11-08",
-      "confirmed_rsi_at_alert": 29.06,
       "furthest_leap": "2029-01-19"
     },
     "CMI": {
@@ -130,11 +115,6 @@
       "confirmed_rsi_at_alert": 25.0,
       "furthest_leap": "2029-01-19"
     },
-    "CENX": {
-      "first_alert_date": "2026-11-15",
-      "confirmed_rsi_at_alert": 25.46,
-      "furthest_leap": "2029-01-19"
-    },
     "AA": {
       "first_alert_date": "2026-11-15",
       "confirmed_rsi_at_alert": 25.97,
@@ -155,44 +135,79 @@
       "confirmed_rsi_at_alert": 26.96,
       "furthest_leap": "2027-12-17"
     },
-    "ADEA": {
-      "first_alert_date": "2026-11-22",
-      "confirmed_rsi_at_alert": 28.13,
-      "furthest_leap": "2029-01-19"
-    },
     "FSLR": {
       "first_alert_date": "2026-11-22",
       "confirmed_rsi_at_alert": 28.35,
       "furthest_leap": "2029-01-19"
     },
-    "NVDA": {
-      "first_alert_date": "2026-11-22",
-      "confirmed_rsi_at_alert": 28.49,
-      "furthest_leap": "2029-01-19"
-    },
-    "SFM": {
-      "first_alert_date": "2026-11-29",
-      "confirmed_rsi_at_alert": 28.45,
-      "furthest_leap": "2029-01-19"
-    },
-    "TDS": {
-      "first_alert_date": "2026-11-29",
-      "confirmed_rsi_at_alert": 28.6,
-      "furthest_leap": "2028-01-21"
-    },
-    "WLK": {
-      "first_alert_date": "2026-11-29",
-      "confirmed_rsi_at_alert": 28.82,
+    "HUBG": {
+      "first_alert_date": "2026-12-06",
+      "confirmed_rsi_at_alert": 21.1,
       "furthest_leap": "2027-12-17"
     },
-    "KNX": {
-      "first_alert_date": "2026-11-29",
-      "confirmed_rsi_at_alert": 29.5,
-      "furthest_leap": "2028-12-15"
+    "VSH": {
+      "first_alert_date": "2026-12-06",
+      "confirmed_rsi_at_alert": 24.57,
+      "furthest_leap": "2029-01-19"
     },
-    "BTU": {
-      "first_alert_date": "2026-11-29",
-      "confirmed_rsi_at_alert": 29.63,
+    "PLAY": {
+      "first_alert_date": "2026-12-06",
+      "confirmed_rsi_at_alert": 24.69,
+      "furthest_leap": "2029-01-19"
+    },
+    "GT": {
+      "first_alert_date": "2026-12-06",
+      "confirmed_rsi_at_alert": 24.8,
+      "furthest_leap": "2029-01-19"
+    },
+    "MNRO": {
+      "first_alert_date": "2026-12-06",
+      "confirmed_rsi_at_alert": 25.63,
+      "furthest_leap": "2027-12-17"
+    },
+    "VRRM": {
+      "first_alert_date": "2026-12-06",
+      "confirmed_rsi_at_alert": 26.43,
+      "furthest_leap": "2029-01-19"
+    },
+    "ON": {
+      "first_alert_date": "2026-12-06",
+      "confirmed_rsi_at_alert": 27.7,
+      "furthest_leap": "2029-01-19"
+    },
+    "AMKR": {
+      "first_alert_date": "2026-12-06",
+      "confirmed_rsi_at_alert": 28.09,
+      "furthest_leap": "2029-01-19"
+    },
+    "JEF": {
+      "first_alert_date": "2026-12-06",
+      "confirmed_rsi_at_alert": 28.1,
+      "furthest_leap": "2029-01-19"
+    },
+    "BROS": {
+      "first_alert_date": "2026-12-06",
+      "confirmed_rsi_at_alert": 28.16,
+      "furthest_leap": "2029-01-19"
+    },
+    "CLSK": {
+      "first_alert_date": "2026-12-06",
+      "confirmed_rsi_at_alert": 28.3,
+      "furthest_leap": "2029-01-19"
+    },
+    "MCHP": {
+      "first_alert_date": "2026-12-06",
+      "confirmed_rsi_at_alert": 28.33,
+      "furthest_leap": "2029-01-19"
+    },
+    "TTMI": {
+      "first_alert_date": "2026-12-06",
+      "confirmed_rsi_at_alert": 28.52,
+      "furthest_leap": "2029-01-19"
+    },
+    "MARA": {
+      "first_alert_date": "2026-12-06",
+      "confirmed_rsi_at_alert": 29.01,
       "furthest_leap": "2029-01-19"
     }
   },
@@ -215,64 +230,10 @@
       "confirmed_rsi_at_alert": 29.83,
       "furthest_leap": "2029-01-19"
     },
-    "ROL": {
-      "recovered_date": "2026-11-01",
-      "was_suppressed_since": "2026-09-06",
-      "confirmed_rsi_at_alert": 23.52,
-      "furthest_leap": "2028-01-21"
-    },
-    "LHX": {
-      "recovered_date": "2026-11-01",
-      "was_suppressed_since": "2026-09-13",
-      "confirmed_rsi_at_alert": 29.9,
-      "furthest_leap": "2028-01-21"
-    },
-    "PNR": {
-      "recovered_date": "2026-11-01",
-      "was_suppressed_since": "2026-09-20",
-      "confirmed_rsi_at_alert": 28.73,
-      "furthest_leap": "2028-01-21"
-    },
-    "CCOI": {
-      "recovered_date": "2026-11-01",
-      "was_suppressed_since": "2026-10-04",
-      "confirmed_rsi_at_alert": 24.27,
-      "furthest_leap": "2028-01-21"
-    },
-    "NEE": {
-      "recovered_date": "2026-11-01",
-      "was_suppressed_since": "2026-10-04",
-      "confirmed_rsi_at_alert": 24.29,
-      "furthest_leap": "2029-01-19"
-    },
-    "CRH": {
-      "recovered_date": "2026-11-01",
-      "was_suppressed_since": "2026-10-04",
-      "confirmed_rsi_at_alert": 24.61,
-      "furthest_leap": "2029-01-19"
-    },
     "CENX": {
-      "recovered_date": "2026-11-01",
-      "was_suppressed_since": "2026-10-04",
-      "confirmed_rsi_at_alert": 27.76,
-      "furthest_leap": "2029-01-19"
-    },
-    "CHTR": {
-      "recovered_date": "2026-11-01",
-      "was_suppressed_since": "2026-10-04",
-      "confirmed_rsi_at_alert": 28.33,
-      "furthest_leap": "2029-01-19"
-    },
-    "WHR": {
-      "recovered_date": "2026-11-01",
-      "was_suppressed_since": "2026-10-04",
-      "confirmed_rsi_at_alert": 29.88,
-      "furthest_leap": "2029-01-19"
-    },
-    "LUMN": {
-      "recovered_date": "2026-11-01",
-      "was_suppressed_since": "2026-10-25",
-      "confirmed_rsi_at_alert": 29.67,
+      "recovered_date": "2026-12-06",
+      "was_suppressed_since": "2026-11-15",
+      "confirmed_rsi_at_alert": 25.46,
       "furthest_leap": "2029-01-19"
     },
     "OLN": {
@@ -282,9 +243,9 @@
       "furthest_leap": "2028-01-21"
     },
     "WLK": {
-      "recovered_date": "2026-11-08",
-      "was_suppressed_since": "2026-09-27",
-      "confirmed_rsi_at_alert": 23.05,
+      "recovered_date": "2026-12-06",
+      "was_suppressed_since": "2026-11-29",
+      "confirmed_rsi_at_alert": 28.82,
       "furthest_leap": "2027-12-17"
     },
     "LVS": {
@@ -366,9 +327,9 @@
       "furthest_leap": "2029-01-19"
     },
     "SFM": {
-      "recovered_date": "2026-11-15",
-      "was_suppressed_since": "2026-11-08",
-      "confirmed_rsi_at_alert": 27.59,
+      "recovered_date": "2026-12-06",
+      "was_suppressed_since": "2026-11-29",
+      "confirmed_rsi_at_alert": 28.45,
       "furthest_leap": "2029-01-19"
     },
     "NXT": {
@@ -513,6 +474,54 @@
       "recovered_date": "2026-11-29",
       "was_suppressed_since": "2026-11-22",
       "confirmed_rsi_at_alert": 28.31,
+      "furthest_leap": "2029-01-19"
+    },
+    "PZZA": {
+      "recovered_date": "2026-12-06",
+      "was_suppressed_since": "2026-09-06",
+      "confirmed_rsi_at_alert": 26.94,
+      "furthest_leap": "2028-12-15"
+    },
+    "ARR": {
+      "recovered_date": "2026-12-06",
+      "was_suppressed_since": "2026-11-01",
+      "confirmed_rsi_at_alert": 23.49,
+      "furthest_leap": "2029-01-19"
+    },
+    "CAT": {
+      "recovered_date": "2026-12-06",
+      "was_suppressed_since": "2026-11-08",
+      "confirmed_rsi_at_alert": 29.06,
+      "furthest_leap": "2029-01-19"
+    },
+    "ADEA": {
+      "recovered_date": "2026-12-06",
+      "was_suppressed_since": "2026-11-22",
+      "confirmed_rsi_at_alert": 28.13,
+      "furthest_leap": "2029-01-19"
+    },
+    "NVDA": {
+      "recovered_date": "2026-12-06",
+      "was_suppressed_since": "2026-11-22",
+      "confirmed_rsi_at_alert": 28.49,
+      "furthest_leap": "2029-01-19"
+    },
+    "TDS": {
+      "recovered_date": "2026-12-06",
+      "was_suppressed_since": "2026-11-29",
+      "confirmed_rsi_at_alert": 28.6,
+      "furthest_leap": "2028-01-21"
+    },
+    "KNX": {
+      "recovered_date": "2026-12-06",
+      "was_suppressed_since": "2026-11-29",
+      "confirmed_rsi_at_alert": 29.5,
+      "furthest_leap": "2028-12-15"
+    },
+    "BTU": {
+      "recovered_date": "2026-12-06",
+      "was_suppressed_since": "2026-11-29",
+      "confirmed_rsi_at_alert": 29.63,
       "furthest_leap": "2029-01-19"
     }
   }
