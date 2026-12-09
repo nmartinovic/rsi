@@ -1,17 +1,6 @@
 {
   "entries": [
     {
-      "timestamp": "2026-09-09T23:47:26Z",
-      "phase": "rsi_scan",
-      "tickers_scanned": 1460,
-      "tickers_failed": 46,
-      "confirmed_oversold": 16,
-      "current_only_oversold": 6,
-      "rate_limits_hit": 0,
-      "duration_seconds": 399,
-      "status": "ok"
-    },
-    {
       "timestamp": "2026-09-10T23:39:29Z",
       "phase": "rsi_scan",
       "tickers_scanned": 1460,
@@ -845,6 +834,17 @@
       "current_only_oversold": 21,
       "rate_limits_hit": 0,
       "duration_seconds": 490,
+      "status": "ok"
+    },
+    {
+      "timestamp": "2026-12-09T06:22:03Z",
+      "phase": "rsi_scan",
+      "tickers_scanned": 1441,
+      "tickers_failed": 65,
+      "confirmed_oversold": 70,
+      "current_only_oversold": 41,
+      "rate_limits_hit": 0,
+      "duration_seconds": 554,
       "status": "ok"
     }
   ]
