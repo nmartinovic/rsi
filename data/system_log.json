@@ -846,6 +846,17 @@
       "rate_limits_hit": 0,
       "duration_seconds": 464,
       "status": "ok"
+    },
+    {
+      "timestamp": "2026-12-13T16:54:50Z",
+      "phase": "leap_check",
+      "tickers_checked": 73,
+      "leaps_found": 38,
+      "alerts_sent": 4,
+      "rate_limits_hit": 0,
+      "pushover_errors": 0,
+      "duration_seconds": 195,
+      "status": "ok"
     }
   ]
 }
