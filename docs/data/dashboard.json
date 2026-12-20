@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T01:05:20Z",
+  "generated_at": "2026-12-20T09:02:52Z",
   "system_status": {
     "universe": {
       "name": "S&P 1500",
@@ -17,15 +17,15 @@
       "status": "ok"
     },
     "leap_check": {
-      "last_run": "2026-12-13T16:54:50Z",
-      "oversold_checked": 73,
-      "leaps_found": 38,
+      "last_run": "2026-12-20T08:55:39Z",
+      "oversold_checked": 154,
+      "leaps_found": 68,
       "rate_limits_hit": 0,
       "status": "ok"
     },
     "alerts": {
-      "total_sent_this_week": 4,
-      "total_suppressed": 39,
+      "total_sent_this_week": 40,
+      "total_suppressed": 69,
       "pushover_errors": 0
     }
   },
@@ -38,7 +38,7 @@
       "price": 2.79,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -58,7 +58,7 @@
       "price": 2.51,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -78,7 +78,7 @@
       "price": 15.29,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -88,7 +88,7 @@
       "price": 245.41,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -98,7 +98,7 @@
       "price": 24.01,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -108,7 +108,7 @@
       "price": 30.19,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -118,7 +118,7 @@
       "price": 27.12,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -128,7 +128,7 @@
       "price": 8.82,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -138,7 +138,7 @@
       "price": 17.02,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -148,7 +148,7 @@
       "price": 50.86,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -178,7 +178,7 @@
       "price": 150.06,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -188,7 +188,7 @@
       "price": 35.99,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -208,7 +208,7 @@
       "price": 55.14,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -218,7 +218,7 @@
       "price": 126.17,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -228,7 +228,7 @@
       "price": 37.23,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -268,7 +268,7 @@
       "price": 51.21,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -276,10 +276,10 @@
       "confirmed_rsi": 20.75,
       "current_rsi": 26.64,
       "price": 569.64,
-      "has_leaps": false,
-      "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
-      "alert_status": "awaiting_leap_check"
+      "has_leaps": true,
+      "furthest_leap_expiry": "2029-01-19",
+      "first_triggered": "2026-12-20",
+      "alert_status": "suppressed"
     },
     {
       "ticker": "CMI",
@@ -308,7 +308,7 @@
       "price": 69.15,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -328,7 +328,7 @@
       "price": 47.41,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -346,10 +346,10 @@
       "confirmed_rsi": 21.75,
       "current_rsi": 19.7,
       "price": 28.07,
-      "has_leaps": false,
-      "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
-      "alert_status": "awaiting_leap_check"
+      "has_leaps": true,
+      "furthest_leap_expiry": "2029-01-19",
+      "first_triggered": "2026-12-20",
+      "alert_status": "suppressed"
     },
     {
       "ticker": "MCY",
@@ -358,7 +358,7 @@
       "price": 74.62,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -388,7 +388,7 @@
       "price": 59.3,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -398,7 +398,7 @@
       "price": 45.24,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -408,7 +408,7 @@
       "price": 25.05,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -418,7 +418,7 @@
       "price": 82.81,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -426,30 +426,30 @@
       "confirmed_rsi": 22.49,
       "current_rsi": 22.27,
       "price": 3.77,
-      "has_leaps": false,
-      "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
-      "alert_status": "awaiting_leap_check"
+      "has_leaps": true,
+      "furthest_leap_expiry": "2029-01-19",
+      "first_triggered": "2026-12-20",
+      "alert_status": "suppressed"
     },
     {
       "ticker": "ALGM",
       "confirmed_rsi": 22.61,
       "current_rsi": 31.3,
       "price": 34.3,
-      "has_leaps": false,
-      "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
-      "alert_status": "awaiting_leap_check"
+      "has_leaps": true,
+      "furthest_leap_expiry": "2028-12-15",
+      "first_triggered": "2026-12-20",
+      "alert_status": "suppressed"
     },
     {
       "ticker": "HBAN",
       "confirmed_rsi": 22.68,
       "current_rsi": 20.74,
       "price": 13.07,
-      "has_leaps": false,
-      "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
-      "alert_status": "awaiting_leap_check"
+      "has_leaps": true,
+      "furthest_leap_expiry": "2029-01-19",
+      "first_triggered": "2026-12-20",
+      "alert_status": "suppressed"
     },
     {
       "ticker": "AUB",
@@ -458,7 +458,7 @@
       "price": 32.05,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -468,7 +468,7 @@
       "price": 20.96,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -478,7 +478,7 @@
       "price": 33.56,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -488,7 +488,7 @@
       "price": 27.33,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -496,10 +496,10 @@
       "confirmed_rsi": 23.74,
       "current_rsi": 30.49,
       "price": 32.85,
-      "has_leaps": false,
-      "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
-      "alert_status": "awaiting_leap_check"
+      "has_leaps": true,
+      "furthest_leap_expiry": "2027-12-17",
+      "first_triggered": "2026-12-20",
+      "alert_status": "suppressed"
     },
     {
       "ticker": "MTZ",
@@ -516,10 +516,10 @@
       "confirmed_rsi": 24.25,
       "current_rsi": 22.22,
       "price": 20.12,
-      "has_leaps": false,
-      "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
-      "alert_status": "awaiting_leap_check"
+      "has_leaps": true,
+      "furthest_leap_expiry": "2029-01-19",
+      "first_triggered": "2026-12-20",
+      "alert_status": "suppressed"
     },
     {
       "ticker": "BOH",
@@ -528,7 +528,7 @@
       "price": 57.0,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -568,7 +568,7 @@
       "price": 404.27,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -588,7 +588,7 @@
       "price": 224.11,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -618,7 +618,7 @@
       "price": 274.58,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -628,7 +628,7 @@
       "price": 11.62,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -638,7 +638,7 @@
       "price": 222.17,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -646,20 +646,20 @@
       "confirmed_rsi": 25.51,
       "current_rsi": 29.09,
       "price": 46.11,
-      "has_leaps": false,
-      "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
-      "alert_status": "awaiting_leap_check"
+      "has_leaps": true,
+      "furthest_leap_expiry": "2029-06-15",
+      "first_triggered": "2026-12-20",
+      "alert_status": "suppressed"
     },
     {
       "ticker": "ACMR",
       "confirmed_rsi": 25.53,
       "current_rsi": 28.03,
       "price": 41.53,
-      "has_leaps": false,
-      "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
-      "alert_status": "awaiting_leap_check"
+      "has_leaps": true,
+      "furthest_leap_expiry": "2029-01-19",
+      "first_triggered": "2026-12-20",
+      "alert_status": "suppressed"
     },
     {
       "ticker": "WERN",
@@ -668,7 +668,7 @@
       "price": 26.36,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -696,20 +696,20 @@
       "confirmed_rsi": 25.73,
       "current_rsi": 23.91,
       "price": 17.8,
-      "has_leaps": false,
-      "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
-      "alert_status": "awaiting_leap_check"
+      "has_leaps": true,
+      "furthest_leap_expiry": "2029-01-19",
+      "first_triggered": "2026-12-20",
+      "alert_status": "suppressed"
     },
     {
       "ticker": "WAL",
       "confirmed_rsi": 25.85,
       "current_rsi": 25.2,
       "price": 62.31,
-      "has_leaps": false,
-      "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
-      "alert_status": "awaiting_leap_check"
+      "has_leaps": true,
+      "furthest_leap_expiry": "2028-12-15",
+      "first_triggered": "2026-12-20",
+      "alert_status": "suppressed"
     },
     {
       "ticker": "HTLD",
@@ -718,7 +718,7 @@
       "price": 9.83,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -728,7 +728,7 @@
       "price": 52.26,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -748,7 +748,7 @@
       "price": 15.01,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -758,7 +758,7 @@
       "price": 10.63,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -768,7 +768,7 @@
       "price": 23.09,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -778,7 +778,7 @@
       "price": 11.05,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -786,10 +786,10 @@
       "confirmed_rsi": 26.05,
       "current_rsi": 23.29,
       "price": 187.96,
-      "has_leaps": false,
-      "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
-      "alert_status": "awaiting_leap_check"
+      "has_leaps": true,
+      "furthest_leap_expiry": "2027-12-17",
+      "first_triggered": "2026-12-20",
+      "alert_status": "suppressed"
     },
     {
       "ticker": "PFBC",
@@ -798,7 +798,7 @@
       "price": 87.02,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -808,7 +808,7 @@
       "price": 62.37,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -818,7 +818,7 @@
       "price": 14.82,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -828,7 +828,7 @@
       "price": 4.92,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -838,7 +838,7 @@
       "price": 319.8,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -846,10 +846,10 @@
       "confirmed_rsi": 26.23,
       "current_rsi": 25.8,
       "price": 108.27,
-      "has_leaps": false,
-      "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
-      "alert_status": "awaiting_leap_check"
+      "has_leaps": true,
+      "furthest_leap_expiry": "2029-01-19",
+      "first_triggered": "2026-12-20",
+      "alert_status": "suppressed"
     },
     {
       "ticker": "UNF",
@@ -866,10 +866,10 @@
       "confirmed_rsi": 26.31,
       "current_rsi": 24.87,
       "price": 54.52,
-      "has_leaps": false,
-      "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
-      "alert_status": "awaiting_leap_check"
+      "has_leaps": true,
+      "furthest_leap_expiry": "2029-01-19",
+      "first_triggered": "2026-12-20",
+      "alert_status": "suppressed"
     },
     {
       "ticker": "GRBK",
@@ -878,7 +878,7 @@
       "price": 50.03,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -888,7 +888,7 @@
       "price": 7.69,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -898,7 +898,7 @@
       "price": 53.46,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -918,7 +918,7 @@
       "price": 42.65,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -926,10 +926,10 @@
       "confirmed_rsi": 26.98,
       "current_rsi": 25.14,
       "price": 196.01,
-      "has_leaps": false,
-      "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
-      "alert_status": "awaiting_leap_check"
+      "has_leaps": true,
+      "furthest_leap_expiry": "2029-01-19",
+      "first_triggered": "2026-12-20",
+      "alert_status": "suppressed"
     },
     {
       "ticker": "ENS",
@@ -938,7 +938,7 @@
       "price": 135.86,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -946,10 +946,10 @@
       "confirmed_rsi": 27.17,
       "current_rsi": 29.72,
       "price": 4.26,
-      "has_leaps": false,
-      "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
-      "alert_status": "awaiting_leap_check"
+      "has_leaps": true,
+      "furthest_leap_expiry": "2029-01-19",
+      "first_triggered": "2026-12-20",
+      "alert_status": "suppressed"
     },
     {
       "ticker": "GNL",
@@ -966,10 +966,10 @@
       "confirmed_rsi": 27.21,
       "current_rsi": 25.95,
       "price": 43.96,
-      "has_leaps": false,
-      "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
-      "alert_status": "awaiting_leap_check"
+      "has_leaps": true,
+      "furthest_leap_expiry": "2027-12-17",
+      "first_triggered": "2026-12-20",
+      "alert_status": "suppressed"
     },
     {
       "ticker": "MMI",
@@ -978,7 +978,7 @@
       "price": 21.34,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -988,7 +988,7 @@
       "price": 343.69,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -998,7 +998,7 @@
       "price": 110.45,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1008,7 +1008,7 @@
       "price": 24.34,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1018,7 +1018,7 @@
       "price": 51.24,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1028,7 +1028,7 @@
       "price": 39.55,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1038,7 +1038,7 @@
       "price": 95.89,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1046,40 +1046,40 @@
       "confirmed_rsi": 27.61,
       "current_rsi": 33.68,
       "price": 137.77,
-      "has_leaps": false,
-      "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
-      "alert_status": "awaiting_leap_check"
+      "has_leaps": true,
+      "furthest_leap_expiry": "2029-01-19",
+      "first_triggered": "2026-12-20",
+      "alert_status": "suppressed"
     },
     {
       "ticker": "RH",
       "confirmed_rsi": 27.62,
       "current_rsi": 23.25,
       "price": 59.91,
-      "has_leaps": false,
-      "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
-      "alert_status": "awaiting_leap_check"
+      "has_leaps": true,
+      "furthest_leap_expiry": "2029-01-19",
+      "first_triggered": "2026-12-20",
+      "alert_status": "suppressed"
     },
     {
       "ticker": "UCTT",
       "confirmed_rsi": 27.64,
       "current_rsi": 32.3,
       "price": 41.16,
-      "has_leaps": false,
-      "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
-      "alert_status": "awaiting_leap_check"
+      "has_leaps": true,
+      "furthest_leap_expiry": "2029-01-19",
+      "first_triggered": "2026-12-20",
+      "alert_status": "suppressed"
     },
     {
       "ticker": "CARR",
       "confirmed_rsi": 27.66,
       "current_rsi": 25.68,
       "price": 49.14,
-      "has_leaps": false,
-      "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
-      "alert_status": "awaiting_leap_check"
+      "has_leaps": true,
+      "furthest_leap_expiry": "2029-01-19",
+      "first_triggered": "2026-12-20",
+      "alert_status": "suppressed"
     },
     {
       "ticker": "ONB",
@@ -1088,7 +1088,7 @@
       "price": 20.71,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1098,7 +1098,7 @@
       "price": 63.61,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1106,10 +1106,10 @@
       "confirmed_rsi": 27.71,
       "current_rsi": 38.52,
       "price": 87.2,
-      "has_leaps": false,
-      "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
-      "alert_status": "awaiting_leap_check"
+      "has_leaps": true,
+      "furthest_leap_expiry": "2029-01-19",
+      "first_triggered": "2026-12-20",
+      "alert_status": "suppressed"
     },
     {
       "ticker": "POWI",
@@ -1118,7 +1118,7 @@
       "price": 45.99,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1136,20 +1136,20 @@
       "confirmed_rsi": 27.93,
       "current_rsi": 28.8,
       "price": 3.98,
-      "has_leaps": false,
-      "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
-      "alert_status": "awaiting_leap_check"
+      "has_leaps": true,
+      "furthest_leap_expiry": "2029-01-19",
+      "first_triggered": "2026-12-20",
+      "alert_status": "suppressed"
     },
     {
       "ticker": "MYRG",
       "confirmed_rsi": 27.94,
       "current_rsi": 35.2,
       "price": 298.77,
-      "has_leaps": false,
-      "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
-      "alert_status": "awaiting_leap_check"
+      "has_leaps": true,
+      "furthest_leap_expiry": "2027-12-17",
+      "first_triggered": "2026-12-20",
+      "alert_status": "suppressed"
     },
     {
       "ticker": "INVA",
@@ -1158,7 +1158,7 @@
       "price": 18.08,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1168,7 +1168,7 @@
       "price": 17.72,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1188,7 +1188,7 @@
       "price": 19.3,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1198,7 +1198,7 @@
       "price": 139.28,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1208,7 +1208,7 @@
       "price": 130.49,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1216,10 +1216,10 @@
       "confirmed_rsi": 28.51,
       "current_rsi": 31.68,
       "price": 23.98,
-      "has_leaps": false,
-      "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
-      "alert_status": "awaiting_leap_check"
+      "has_leaps": true,
+      "furthest_leap_expiry": "2029-01-19",
+      "first_triggered": "2026-12-20",
+      "alert_status": "suppressed"
     },
     {
       "ticker": "OTTR",
@@ -1228,7 +1228,7 @@
       "price": 71.35,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1236,10 +1236,10 @@
       "confirmed_rsi": 28.61,
       "current_rsi": 32.41,
       "price": 111.99,
-      "has_leaps": false,
-      "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
-      "alert_status": "awaiting_leap_check"
+      "has_leaps": true,
+      "furthest_leap_expiry": "2029-01-19",
+      "first_triggered": "2026-12-20",
+      "alert_status": "suppressed"
     },
     {
       "ticker": "CASH",
@@ -1248,7 +1248,7 @@
       "price": 64.47,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1258,7 +1258,7 @@
       "price": 19.13,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1268,7 +1268,7 @@
       "price": 106.13,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1276,10 +1276,10 @@
       "confirmed_rsi": 28.75,
       "current_rsi": 31.28,
       "price": 64.92,
-      "has_leaps": false,
-      "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
-      "alert_status": "awaiting_leap_check"
+      "has_leaps": true,
+      "furthest_leap_expiry": "2027-12-17",
+      "first_triggered": "2026-12-20",
+      "alert_status": "suppressed"
     },
     {
       "ticker": "JBSS",
@@ -1288,7 +1288,7 @@
       "price": 58.49,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1298,7 +1298,7 @@
       "price": 45.26,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1306,10 +1306,10 @@
       "confirmed_rsi": 28.83,
       "current_rsi": 26.54,
       "price": 55.2,
-      "has_leaps": false,
-      "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
-      "alert_status": "awaiting_leap_check"
+      "has_leaps": true,
+      "furthest_leap_expiry": "2028-12-15",
+      "first_triggered": "2026-12-20",
+      "alert_status": "suppressed"
     },
     {
       "ticker": "BKU",
@@ -1318,7 +1318,7 @@
       "price": 37.19,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1328,7 +1328,7 @@
       "price": 35.37,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1338,7 +1338,7 @@
       "price": 30.64,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1346,10 +1346,10 @@
       "confirmed_rsi": 29.12,
       "current_rsi": 33.36,
       "price": 34.1,
-      "has_leaps": false,
-      "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
-      "alert_status": "awaiting_leap_check"
+      "has_leaps": true,
+      "furthest_leap_expiry": "2029-01-19",
+      "first_triggered": "2026-12-20",
+      "alert_status": "suppressed"
     },
     {
       "ticker": "LOPE",
@@ -1358,7 +1358,7 @@
       "price": 110.41,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1368,7 +1368,7 @@
       "price": 4.75,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1396,10 +1396,10 @@
       "confirmed_rsi": 29.23,
       "current_rsi": 29.12,
       "price": 128.32,
-      "has_leaps": false,
-      "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
-      "alert_status": "awaiting_leap_check"
+      "has_leaps": true,
+      "furthest_leap_expiry": "2029-01-19",
+      "first_triggered": "2026-12-20",
+      "alert_status": "suppressed"
     },
     {
       "ticker": "HTH",
@@ -1408,7 +1408,7 @@
       "price": 30.9,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1416,20 +1416,20 @@
       "confirmed_rsi": 29.25,
       "current_rsi": 27.6,
       "price": 61.82,
-      "has_leaps": false,
-      "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
-      "alert_status": "awaiting_leap_check"
+      "has_leaps": true,
+      "furthest_leap_expiry": "2029-01-19",
+      "first_triggered": "2026-12-20",
+      "alert_status": "suppressed"
     },
     {
       "ticker": "FITB",
       "confirmed_rsi": 29.27,
       "current_rsi": 27.38,
       "price": 45.97,
-      "has_leaps": false,
-      "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
-      "alert_status": "awaiting_leap_check"
+      "has_leaps": true,
+      "furthest_leap_expiry": "2029-01-19",
+      "first_triggered": "2026-12-20",
+      "alert_status": "suppressed"
     },
     {
       "ticker": "FBRT",
@@ -1438,7 +1438,7 @@
       "price": 6.14,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1456,20 +1456,20 @@
       "confirmed_rsi": 29.44,
       "current_rsi": 33.08,
       "price": 31.51,
-      "has_leaps": false,
-      "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
-      "alert_status": "awaiting_leap_check"
+      "has_leaps": true,
+      "furthest_leap_expiry": "2027-12-17",
+      "first_triggered": "2026-12-20",
+      "alert_status": "suppressed"
     },
     {
       "ticker": "CYTK",
       "confirmed_rsi": 29.46,
       "current_rsi": 28.77,
       "price": 51.14,
-      "has_leaps": false,
-      "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
-      "alert_status": "awaiting_leap_check"
+      "has_leaps": true,
+      "furthest_leap_expiry": "2029-01-19",
+      "first_triggered": "2026-12-20",
+      "alert_status": "suppressed"
     },
     {
       "ticker": "FFBC",
@@ -1478,7 +1478,7 @@
       "price": 26.63,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1486,10 +1486,10 @@
       "confirmed_rsi": 29.64,
       "current_rsi": 34.83,
       "price": 151.3,
-      "has_leaps": false,
-      "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
-      "alert_status": "awaiting_leap_check"
+      "has_leaps": true,
+      "furthest_leap_expiry": "2029-01-19",
+      "first_triggered": "2026-12-20",
+      "alert_status": "suppressed"
     },
     {
       "ticker": "GLPI",
@@ -1498,7 +1498,7 @@
       "price": 37.35,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1508,7 +1508,7 @@
       "price": 18.9,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1528,7 +1528,7 @@
       "price": 17.81,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1538,7 +1538,7 @@
       "price": 55.19,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1548,7 +1548,7 @@
       "price": 131.13,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1556,10 +1556,10 @@
       "confirmed_rsi": 29.93,
       "current_rsi": 26.5,
       "price": 23.92,
-      "has_leaps": false,
-      "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
-      "alert_status": "awaiting_leap_check"
+      "has_leaps": true,
+      "furthest_leap_expiry": "2029-01-19",
+      "first_triggered": "2026-12-20",
+      "alert_status": "suppressed"
     },
     {
       "ticker": "TRMK",
@@ -1568,7 +1568,7 @@
       "price": 37.59,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-19",
+      "first_triggered": "2026-12-20",
       "alert_status": "awaiting_leap_check"
     }
   ],
@@ -1887,8 +1887,8 @@
       "ticker": "ON",
       "confirmed_rsi": 35.66,
       "current_rsi": 44.05,
-      "recovered_date": "2026-11-22",
-      "was_suppressed_since": "2026-11-15"
+      "recovered_date": "2026-12-20",
+      "was_suppressed_since": "2026-12-06"
     },
     {
       "ticker": "BKR",
@@ -1929,8 +1929,8 @@
       "ticker": "MARA",
       "confirmed_rsi": 31.56,
       "current_rsi": 30.73,
-      "recovered_date": "2026-11-22",
-      "was_suppressed_since": "2026-11-15"
+      "recovered_date": "2026-12-20",
+      "was_suppressed_since": "2026-12-06"
     },
     {
       "ticker": "TTMI",
@@ -1999,8 +1999,8 @@
       "ticker": "CLSK",
       "confirmed_rsi": 30.54,
       "current_rsi": 30.42,
-      "recovered_date": "2026-11-29",
-      "was_suppressed_since": "2026-11-22"
+      "recovered_date": "2026-12-20",
+      "was_suppressed_since": "2026-12-06"
     },
     {
       "ticker": "VSH",
@@ -2113,6 +2113,27 @@
       "current_rsi": 41.13,
       "recovered_date": "2026-12-13",
       "was_suppressed_since": "2026-12-06"
+    },
+    {
+      "ticker": "HTZ",
+      "confirmed_rsi": 34.57,
+      "current_rsi": 35.03,
+      "recovered_date": "2026-12-20",
+      "was_suppressed_since": "2026-10-04"
+    },
+    {
+      "ticker": "LUMN",
+      "confirmed_rsi": 33.15,
+      "current_rsi": 39.15,
+      "recovered_date": "2026-12-20",
+      "was_suppressed_since": "2026-11-08"
+    },
+    {
+      "ticker": "RWT",
+      "confirmed_rsi": 31.87,
+      "current_rsi": 27.33,
+      "recovered_date": "2026-12-20",
+      "was_suppressed_since": "2026-11-22"
     }
   ],
   "all_rsi_values": {
