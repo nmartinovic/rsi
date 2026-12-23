@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T03:06:10Z",
+  "generated_at": "2026-12-23T02:03:57Z",
   "system_status": {
     "universe": {
       "name": "S&P 1500",
@@ -8,7 +8,7 @@
       "status": "ok"
     },
     "rsi_scan": {
-      "last_run": "2026-12-22T02:59:08Z",
+      "last_run": "2026-12-23T01:56:11Z",
       "tickers_scanned": 1436,
       "tickers_failed": 70,
       "rate_limits_hit": 0,
@@ -38,7 +38,7 @@
       "price": 21.09,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -58,7 +58,7 @@
       "price": 19.38,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -88,7 +88,7 @@
       "price": 23.42,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -98,7 +98,7 @@
       "price": 125.65,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -118,7 +118,7 @@
       "price": 58.98,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -148,7 +148,7 @@
       "price": 50.01,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -158,7 +158,7 @@
       "price": 8.73,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -178,7 +178,7 @@
       "price": 36.76,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -188,7 +188,7 @@
       "price": 25.11,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -198,7 +198,7 @@
       "price": 50.64,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -248,7 +248,7 @@
       "price": 3.14,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -258,7 +258,7 @@
       "price": 73.97,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -288,7 +288,7 @@
       "price": 11.77,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -298,7 +298,7 @@
       "price": 56.98,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -318,7 +318,7 @@
       "price": 44.86,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -328,7 +328,7 @@
       "price": 30.13,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -348,7 +348,7 @@
       "price": 33.67,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -378,7 +378,7 @@
       "price": 237.99,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -388,7 +388,7 @@
       "price": 69.13,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -428,7 +428,7 @@
       "price": 19.3,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -438,7 +438,7 @@
       "price": 22.26,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -448,7 +448,7 @@
       "price": 32.15,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -468,7 +468,7 @@
       "price": 9.89,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -498,7 +498,7 @@
       "price": 15.72,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -508,7 +508,7 @@
       "price": 26.2,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -518,7 +518,7 @@
       "price": 21.8,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -538,7 +538,7 @@
       "price": 17.77,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -548,7 +548,7 @@
       "price": 136.43,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -558,7 +558,7 @@
       "price": 3.15,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -578,7 +578,7 @@
       "price": 33.38,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -588,7 +588,7 @@
       "price": 15.21,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -658,7 +658,7 @@
       "price": 21.18,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -668,7 +668,7 @@
       "price": 30.64,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -678,7 +678,7 @@
       "price": 32.91,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -708,7 +708,7 @@
       "price": 6.09,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -718,7 +718,7 @@
       "price": 2.51,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -728,7 +728,7 @@
       "price": 227.65,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -748,7 +748,7 @@
       "price": 7.11,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -768,7 +768,7 @@
       "price": 7.95,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -788,7 +788,7 @@
       "price": 27.35,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -798,7 +798,7 @@
       "price": 104.15,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -818,7 +818,7 @@
       "price": 36.99,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -828,7 +828,7 @@
       "price": 62.87,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -838,7 +838,7 @@
       "price": 13.34,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -848,7 +848,7 @@
       "price": 4.86,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -858,7 +858,7 @@
       "price": 35.65,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -898,7 +898,7 @@
       "price": 36.67,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -908,7 +908,7 @@
       "price": 26.39,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -918,7 +918,7 @@
       "price": 15.03,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -948,7 +948,7 @@
       "price": 30.92,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -968,7 +968,7 @@
       "price": 47.52,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -978,7 +978,7 @@
       "price": 43.01,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -988,7 +988,7 @@
       "price": 5.11,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -998,7 +998,7 @@
       "price": 161.62,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1008,7 +1008,7 @@
       "price": 614.04,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1018,7 +1018,7 @@
       "price": 114.77,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1028,7 +1028,7 @@
       "price": 55.03,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1038,7 +1038,7 @@
       "price": 34.33,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1048,7 +1048,7 @@
       "price": 19.89,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1058,7 +1058,7 @@
       "price": 161.18,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1068,7 +1068,7 @@
       "price": 38.92,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1078,7 +1078,7 @@
       "price": 207.19,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1088,7 +1088,7 @@
       "price": 46.03,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1098,7 +1098,7 @@
       "price": 19.02,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1108,7 +1108,7 @@
       "price": 27.93,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1128,7 +1128,7 @@
       "price": 317.75,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1138,7 +1138,7 @@
       "price": 129.72,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1148,7 +1148,7 @@
       "price": 159.58,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1168,7 +1168,7 @@
       "price": 10.69,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1188,7 +1188,7 @@
       "price": 276.13,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1198,7 +1198,7 @@
       "price": 32.61,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1208,7 +1208,7 @@
       "price": 130.65,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1218,7 +1218,7 @@
       "price": 348.0,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1228,7 +1228,7 @@
       "price": 91.85,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1238,7 +1238,7 @@
       "price": 407.67,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1248,7 +1248,7 @@
       "price": 60.62,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1258,7 +1258,7 @@
       "price": 47.91,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1268,7 +1268,7 @@
       "price": 22.23,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1278,7 +1278,7 @@
       "price": 71.8,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1288,7 +1288,7 @@
       "price": 168.35,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1298,7 +1298,7 @@
       "price": 6.45,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1308,7 +1308,7 @@
       "price": 64.24,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1318,7 +1318,7 @@
       "price": 21.39,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1328,7 +1328,7 @@
       "price": 4.57,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1348,7 +1348,7 @@
       "price": 822.17,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1368,7 +1368,7 @@
       "price": 191.13,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1378,7 +1378,7 @@
       "price": 5.43,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1388,7 +1388,7 @@
       "price": 19.6,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1398,7 +1398,7 @@
       "price": 7.76,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1408,7 +1408,7 @@
       "price": 25.99,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1428,7 +1428,7 @@
       "price": 23.38,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1458,7 +1458,7 @@
       "price": 112.78,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1468,7 +1468,7 @@
       "price": 59.2,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1478,7 +1478,7 @@
       "price": 4.82,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1488,7 +1488,7 @@
       "price": 52.7,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1508,7 +1508,7 @@
       "price": 32.17,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     },
     {
@@ -1518,7 +1518,7 @@
       "price": 34.82,
       "has_leaps": false,
       "furthest_leap_expiry": null,
-      "first_triggered": "2026-12-22",
+      "first_triggered": "2026-12-23",
       "alert_status": "awaiting_leap_check"
     }
   ],
