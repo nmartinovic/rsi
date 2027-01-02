@@ -846,6 +846,17 @@
       "rate_limits_hit": 0,
       "duration_seconds": 339,
       "status": "ok"
+    },
+    {
+      "timestamp": "2027-01-02T02:23:30Z",
+      "phase": "rsi_scan",
+      "tickers_scanned": 1436,
+      "tickers_failed": 70,
+      "confirmed_oversold": 148,
+      "current_only_oversold": 28,
+      "rate_limits_hit": 0,
+      "duration_seconds": 484,
+      "status": "ok"
     }
   ]
 }
